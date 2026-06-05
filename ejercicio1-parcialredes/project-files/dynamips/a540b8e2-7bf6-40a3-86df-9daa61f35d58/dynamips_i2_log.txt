@@ -1,0 +1,111 @@
+Jun 05 14:31:17.236 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jun 05 14:31:17.236 HYPERVISOR: Started on IP = localhost, TCP port = 55700.
+Jun 05 14:31:17.724 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 05 14:31:17.726 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\HP\GNS3\projects\ejercicio1-parcialredes\project-files\dynamips 
+Jun 05 14:31:17.728 GENERAL: working_dir=C:\Users\HP\GNS3\projects\ejercicio1-parcialredes\project-files\dynamips
+Jun 05 14:31:17.728 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\HP\GNS3\projects\ejercicio1-parcialredes\project-files\dynamips\183fe106-a79d-4ff6-ad70-7c1cf03a209b 
+Jun 05 14:31:17.728 GENERAL: working_dir=C:\Users\HP\GNS3\projects\ejercicio1-parcialredes\project-files\dynamips\183fe106-a79d-4ff6-ad70-7c1cf03a209b
+Jun 05 14:31:17.728 HYPERVISOR: exec_cmd: vm create R2 2 c3725 
+Jun 05 14:31:17.740 VM: VM R2 created.
+Jun 05 14:31:17.742 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+Jun 05 14:31:17.742 HYPERVISOR: exec_cmd: c3725 get_mac_addr R2 
+Jun 05 14:31:17.744 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Jun 05 14:31:17.744 HYPERVISOR: exec_cmd: vm set_exec_area R2 64 
+Jun 05 14:31:17.746 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:31:17.746 HYPERVISOR: exec_cmd: vm set_idle_pc R2 0x60c09aa0 
+Jun 05 14:31:17.748 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 05 14:31:17.750 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+Jun 05 14:31:17.750 HYPERVISOR: exec_cmd: vm set_ram R2 256 
+Jun 05 14:31:17.883 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 05 14:31:33.785 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 05 14:31:38.127 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 05 14:31:50.381 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/HP/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T14.image 
+Jun 05 14:34:26.029 HYPERVISOR: exec_cmd: nio create_udp udp-04417192-0d86-4951-9e57-a1166df15917 10016 127.0.0.1 10017 
+Jun 05 14:34:26.441 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-04417192-0d86-4951-9e57-a1166df15917 
+Jun 05 14:34:26.445 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:34:33.099 HYPERVISOR: exec_cmd: nio create_udp udp-35089a1f-6086-4523-ad3b-ba0071b8d978 10020 127.0.0.1 10021 
+Jun 05 14:34:33.233 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-35089a1f-6086-4523-ad3b-ba0071b8d978 
+Jun 05 14:34:33.233 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:34:45.404 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:34:45.406 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 1 
+Jun 05 14:34:45.410 HYPERVISOR: exec_cmd: nio delete udp-35089a1f-6086-4523-ad3b-ba0071b8d978 
+Jun 05 14:34:51.344 HYPERVISOR: exec_cmd: nio create_udp udp-f017b2ea-83f8-4e55-9833-9f3034645520 10020 127.0.0.1 10021 
+Jun 05 14:34:51.350 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-f017b2ea-83f8-4e55-9833-9f3034645520 
+Jun 05 14:34:51.352 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:37:12.176 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Jun 05 14:37:12.178 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\HP\GNS3\projects\ejercicio1-parcialredes\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-256.ghost 
+Jun 05 14:37:12.180 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:37:12.182 HYPERVISOR: exec_cmd: vm set_config R2 configs\i2_startup-config.cfg 
+Jun 05 14:37:12.183 HYPERVISOR: exec_cmd: vm start R2 
+Jun 05 14:37:42.620 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:37:42.650 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:38:48.192 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:38:48.192 HYPERVISOR: exec_cmd: vm stop R2 
+Jun 05 14:38:48.423 VM: VM R2 shutdown.
+Jun 05 14:38:48.426 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:38:52.224 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Jun 05 14:38:52.226 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\HP\GNS3\projects\ejercicio1-parcialredes\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-256.ghost 
+Jun 05 14:38:52.226 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:38:52.231 HYPERVISOR: exec_cmd: vm set_config R2 configs\i2_startup-config.cfg 
+Jun 05 14:38:52.231 HYPERVISOR: exec_cmd: vm start R2 
+Jun 05 14:39:22.802 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:39:22.850 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:47:43.427 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:47:43.427 HYPERVISOR: exec_cmd: vm stop R2 
+Jun 05 14:47:43.695 VM: VM R2 shutdown.
+Jun 05 14:47:43.697 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:48:22.818 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:48:22.818 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 0 
+Jun 05 14:48:22.818 HYPERVISOR: exec_cmd: nio delete udp-04417192-0d86-4951-9e57-a1166df15917 
+Jun 05 14:49:01.146 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:49:01.146 HYPERVISOR: exec_cmd: vm slot_add_binding R2 1 0 NM-4T 
+Jun 05 14:49:38.838 HYPERVISOR: exec_cmd: nio create_udp udp-53c7b3d2-b10f-49fd-843e-c92abdb2bf6a 10016 127.0.0.1 10017 
+Jun 05 14:49:38.854 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-53c7b3d2-b10f-49fd-843e-c92abdb2bf6a 
+Jun 05 14:49:38.854 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:50:21.462 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Jun 05 14:50:21.462 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\HP\GNS3\projects\ejercicio1-parcialredes\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-256.ghost 
+Jun 05 14:50:21.462 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:50:21.471 HYPERVISOR: exec_cmd: vm set_config R2 configs\i2_startup-config.cfg 
+Jun 05 14:50:21.471 HYPERVISOR: exec_cmd: vm start R2 
+Jun 05 14:50:52.004 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:50:52.047 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:53:53.939 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:53:53.941 HYPERVISOR: exec_cmd: vm stop R2 
+Jun 05 14:53:54.204 VM: VM R2 shutdown.
+Jun 05 14:53:54.208 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:53:57.207 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:53:57.207 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 0 
+Jun 05 14:53:57.207 HYPERVISOR: exec_cmd: nio delete udp-53c7b3d2-b10f-49fd-843e-c92abdb2bf6a 
+Jun 05 14:54:11.138 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:54:11.145 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 1 
+Jun 05 14:54:11.145 HYPERVISOR: exec_cmd: nio delete udp-f017b2ea-83f8-4e55-9833-9f3034645520 
+Jun 05 14:54:20.651 HYPERVISOR: exec_cmd: nio create_udp udp-d39d85c0-b51b-4240-b393-d788fb29d222 10016 127.0.0.1 10017 
+Jun 05 14:54:20.659 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-d39d85c0-b51b-4240-b393-d788fb29d222 
+Jun 05 14:54:20.659 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:54:24.275 HYPERVISOR: exec_cmd: nio create_udp udp-b8909ca5-2cba-47ae-abe6-e2a6cfd1e90e 10020 127.0.0.1 10021 
+Jun 05 14:54:24.279 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-b8909ca5-2cba-47ae-abe6-e2a6cfd1e90e 
+Jun 05 14:54:24.282 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:55:08.159 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Jun 05 14:55:08.163 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\HP\GNS3\projects\ejercicio1-parcialredes\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-256.ghost 
+Jun 05 14:55:08.163 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:55:08.165 HYPERVISOR: exec_cmd: vm set_config R2 configs\i2_startup-config.cfg 
+Jun 05 14:55:08.167 HYPERVISOR: exec_cmd: vm start R2 
+Jun 05 14:55:38.598 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:55:38.642 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:56:13.368 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:56:13.368 HYPERVISOR: exec_cmd: vm stop R2 
+Jun 05 14:56:13.607 VM: VM R2 shutdown.
+Jun 05 14:56:13.608 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:56:19.515 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Jun 05 14:56:19.515 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\HP\GNS3\projects\ejercicio1-parcialredes\project-files\dynamips\c3725-adventerprisek9-mz.124-15.T14.image-256.ghost 
+Jun 05 14:56:19.515 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 14:56:19.515 HYPERVISOR: exec_cmd: vm set_config R2 configs\i2_startup-config.cfg 
+Jun 05 14:56:19.515 HYPERVISOR: exec_cmd: vm start R2 
+Jun 05 14:56:49.978 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 14:56:50.001 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 15:11:20.415 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 15:11:20.440 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 05 15:20:57.953 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 05 15:20:57.953 HYPERVISOR: exec_cmd: vm stop R2 
+Jun 05 15:20:58.179 VM: VM R2 shutdown.
+Jun 05 15:20:58.187 HYPERVISOR: exec_cmd: vm extract_config R2 
